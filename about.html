@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Jesse Yarney's background, skills, interests and contact details.">
+  <title>Jesse Yarney | About & Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html">JY<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About & Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <section class="page-heading">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h1>About <span>Me</span></h1>
+      <p>A little about my background, interests and the skills I am developing.</p>
+    </section>
+
+    <section class="content-section about-grid">
+      <div>
+        <h2>My story</h2>
+        <p>My name is Jesse Macsai Yarney, and I am a first-year Computer Engineering student at Kwame Nkrumah University of Science and Technology (KNUST), Ghana.</p>
+        <p>I chose this field because I am interested in technology and its potential to solve problems. I am especially curious about Artificial Intelligence and accessible technology. In the future, I hope to become a successful technology entrepreneur and create innovative solutions that can make a positive difference.</p>
+      </div>
+      <aside class="info-card">
+        <h3>At a glance</h3>
+        <p><strong>Programme:</strong> Computer Engineering</p>
+        <p><strong>Institution:</strong> KNUST</p>
+        <p><strong>Level:</strong> First Year</p>
+        <p><strong>Career ambition:</strong> Technology Entrepreneur</p>
+      </aside>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>My Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>HTML</h3><p>Learning to structure web pages using semantic HTML.</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>CSS</h3><p>Learning to style pages and create responsive layouts.</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>JavaScript</h3><p>Learning the basics of adding interaction to websites.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow">MY WORK</p>
+        <h2>Projects</h2>
+      </div>
+      <article class="project-card">
+        <div><span class="project-tag">IN PROGRESS</span><h3>Personal Portfolio Website</h3><p>A two-page website introducing me, my interests and the skills I am developing. This is my web development capstone project.</p></div>
+      </article>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+        <p>Use the form below to write a message.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button class="button button-primary" type="submit">Prepare message</button>
+        
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="year"></span> Jesse Macsai Yarney</p>
+      <p><a href="index.html">Back to Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>
