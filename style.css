@@ -37,14 +37,13 @@ a { color: inherit; text-decoration: none; }
   width: 320px;
   height: 350px;
   object-fit: cover;
+    max-width: 100%;
   object-position: center;
   border-radius: 15px;
   border: 5px solid var(--gold-light);
   box-shadow: 0 20px 50px #0b183026;
   display: block;
 }
-.orbit { position: absolute; border: 1px solid #d7ad5480; border-radius: 50%; width: 300px; height: 300px; transform: rotate(-25deg); }
-.orbit-two { width: 340px; height: 250px; transform: rotate(35deg); }
 .gold-dot { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: var(--gold); top: 32px; right: 45px; }
 .quick-intro { background: var(--navy); color: white; padding: 65px 0; }
 .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
@@ -95,9 +94,6 @@ a { color: inherit; text-decoration: none; }
   justify-content: center;
   align-items: center;
 }
-  .profile-circle { width: 180px; height: 180px; font-size: 3.2rem; }
-  .orbit { width: 240px; height: 240px; }
-  .orbit-two { width: 270px; height: 200px; }
   .intro-grid, .about-grid, .skills-grid, .form-row { grid-template-columns: 1fr; }
   .intro-grid { gap: 20px; }
   .contact-section { padding: 23px; }
