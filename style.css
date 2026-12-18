@@ -37,7 +37,6 @@ a { color: inherit; text-decoration: none; }
   width: 320px;
   height: 350px;
   object-fit: cover;
-    max-width: 100%;
   object-position: center;
   border-radius: 15px;
   border: 5px solid var(--gold-light);
